@@ -1,6 +1,7 @@
-# ATS Resume Analyzer
+# ATS Resume Analyzer - 
 
-A Python-based application that analyzes resumes against job descriptions and identifies matching and missing technical skills.
+A Python-based ATS Resume Analyzer that extracts resume content from PDF files and compares it with job descriptions.
+Uses NLP-based text processing, keyword matching, Pandas, Scikit-learn, and Streamlit to generate resume compatibility scores.
 
 ## Features
 - Upload PDF and TXT resumes
