@@ -1,4 +1,4 @@
-# ATS Resume Analyzer - 
+# ATS Resume Analyzer - NLP-based text processing, keyword matching, Pandas, Scikit-learn, and Streamlit to generate resume compatibility scores.
 
 A Python-based ATS Resume Analyzer that extracts resume content from PDF files and compares it with job descriptions.
 Uses NLP-based text processing, keyword matching, Pandas, Scikit-learn, and Streamlit to generate resume compatibility scores.
